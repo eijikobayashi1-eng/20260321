@@ -1,0 +1,29 @@
+{
+  "name": "colt-manga-agents",
+  "version": "1.0.0",
+  "description": "コルト 漫画制作AIエージェントチーム（MANGA00オーケストレーター）",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "manga": "tsx src/cli.ts",
+    "demo": "COLT_MOCK=1 tsx src/cli.ts demo"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "bin": {
+    "colt-manga": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
